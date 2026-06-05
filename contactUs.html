@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PETBot - Contact Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+    <!-- nav start -->
+    <header>
+        <nav class="navbar navbar-expand-lg text-light">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="images/logo.png" class="img-fluid" alt="">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                    <i class="bi bi-list"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Category</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="bottles.html">Bottles</a></li>
+                                <li><a class="dropdown-item" href="jars.html">Jars/Container</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="allProducts.html">All Products</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="gallary.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contactUs.html">Contact Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="feedback.html">FeedBack</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Queries.html">Queries</a></li>
+                        <li class="nav-item"><a class="nav-link" href="siteMap.html">SiteMap</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- contact us banner start -->
+    <section style="height: 300px; background-color: rgb(16, 16, 99);" 
+        class="w-100 d-flex flex-column text-white justify-content-center align-items-center pt-5">
+        <h2 class="display-4 text-center fw-medium">Contact Us</h2>
+        <p class="text-center">Get in touch with our team for inquiries and support</p>
+    </section>
+
+    <!-- contact content section start -->
+    <section class="p-5">
+        <div class="contact-section-container">
+            <div class="row">
+                <!-- left column contact start -->
+                <div class="col-lg-5">
+                    <h3>Get In Touch</h3>
+                    <p>We're here to help! Whether you have questions about our products, need a custom quote, or want to discuss your packaging requirements, our team is ready to assist you.</p>
+
+                    <div class="contact-card border rounded card mb-3 p-3">
+                        <h4><i class="bi bi-geo-alt-fill text-primary"></i> Address</h4>
+                        <ul>
+                            <li>PETBot Manufacturing Unit</li>
+                            <li>Industrial Area, Plot No. 123</li>
+                            <li>Manufacturing Zone, Sector 45</li>
+                            <li>City, State - 123456</li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-card border rounded card mb-3 p-3">
+                        <h4><i class="bi bi-telephone text-primary"></i> Contact</h4>
+                        <ul>
+                            <li>Sales: +1 (555) 123-4567</li>
+                            <li>Support: +1 (555) 123-4568</li>
+                            <li>Office: +1 (555) 123-4569</li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-card border rounded card mb-3 p-3">
+                        <h4><i class="bi bi-envelope text-primary"></i> Email</h4>
+                        <ul>
+                            <li>General Inquiries: info@petbot.com</li>
+                            <li>Sales: sales@petbot.com</li>
+                            <li>Support: support@petbot.com</li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-card border rounded card mb-3 p-3">
+                        <h4><i class="bi bi-clock text-primary"></i> Business Hours</h4>
+                        <ul>
+                            <li>Monday - Friday: 9:00 AM - 6:00 PM</li>
+                            <li>Saturday: 9:00 AM - 2:00 PM</li>
+                            <li>Sunday: Closed</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- left column contact end -->
+
+                <!-- right column form start -->
+                <div class="col-lg-7">
+                    <div class="border p-5 border rounded shadow-sm">
+                        <!-- Form with action to thankyou.html -->
+                        <form action="thankyou.html" method="GET">
+                            <h3 class="pt-2 pb-4 fw-bold">Send Us a Message</h3>
+
+                            <!-- Name -->
+                            <div class="mb-3">
+                                <label class="form-label">Full Name <span class="text-danger">*</span></label>
+                                <input type="text" name="fullName" class="form-control" 
+                                    placeholder="John Doe"
+                                    pattern="[A-Za-z\s]{2,50}"
+                                    minlength="2" maxlength="50"
+                                    title="Only letters and spaces, 2-50 characters"
+                                    required>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="mb-3">
+                                <label class="form-label">Email <span class="text-danger">*</span></label>
+                                <input type="email" name="email" class="form-control"
+                                    placeholder="john@gmail.com"
+                                    pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"
+                                    title="Valid email, e.g. john@gmail.com"
+                                    required>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="mb-3">
+                                <label class="form-label">Phone</label>
+                                <input type="tel" name="phone" class="form-control"
+                                    placeholder="+1 (555) 123-4567"
+                                    pattern="[\+]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}"
+                                    title="Valid phone number">
+                            </div>
+
+                            <!-- Subject -->
+                            <div class="mb-3">
+                                <label class="form-label">Subject <span class="text-danger">*</span></label>
+                                <input type="text" name="subject" class="form-control"
+                                    placeholder="How can we help?"
+                                    pattern="[A-Za-z0-9\s\-_,.!?]{5,100}"
+                                    minlength="5" maxlength="100"
+                                    title="Subject 5 to 100 characters"
+                                    required>
+                            </div>
+
+                            <!-- Message -->
+                            <div class="mb-3">
+                                <label class="form-label">Message <span class="text-danger">*</span></label>
+                                <textarea name="message" class="form-control" rows="5"
+                                    placeholder="Your message here..."
+                                    minlength="10" maxlength="1000"
+                                    title="Minimum 10 and maximum 1000 characters"
+                                    required></textarea>
+                                <div class="form-text text-end">Max 1000 characters</div>
+                            </div>
+
+                            <button type="submit" class="btn custom-btn btn-outline-primary w-100 py-2 fw-bold">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- visit section -->
+    <section class="py-5 my-5 d-flex flex-column justify-content-center align-items-center text-center shadow-lg" 
+        style="background-color: rgb(137, 137, 250); border-radius: 25px; min-height: 300px;">
+        <div class="container">
+            <h3 class="fw-bold mb-3 text-white">Visit Our Manufacturing Unit</h3>
+            <p class="mb-4 opacity-75 text-white">Interested in seeing our state-of-the-art facility? Schedule a visit.</p>
+            <p class="mb-4 opacity-75 text-white">Please contact us at least 48 hours in advance.</p>
+        </div>
+    </section>
+
+    <!-- footer start -->
+    <footer class="container-fluid py-5" style="background-color: #0b1120;">
+        <div class="row">
+            <div class="col-md-3 text-white">
+                <img src="images/logo.png" class="footer-logo mt-2">
+                <p class="text-secondary mt-3" style="font-size: 14px;">Leading manufacturer and supplier of high-quality PET/PP/PC bottles.</p>
+            </div>
+            <div class="col-md-3 text-white mt-4">
+                <h2 class="mb-4">Products</h2>
+                <ul class="list-unstyled text-secondary">
+                    <li class="py-2 ms-5">PET Bottles</li>
+                    <li class="py-2 ms-5">Jars & Containers</li>
+                    <li class="py-2 ms-5">Gallery</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-white mt-4">
+                <h2 class="mb-4">Company</h2>
+                <ul class="list-unstyled text-secondary">
+                    <li class="py-2 ms-5">About Us</li>
+                    <li class="py-2 ms-5">Feedback</li>
+                    <li class="py-2 ms-5">Queries</li>
+                    <li class="py-2 ms-5">Sitemap</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-white mt-4">
+                <h2 class="mb-4">Contact</h2>
+                <ul class="list-unstyled text-secondary">
+                    <li class="py-2"><i class="bi bi-geo-alt me-2"></i>Industrial Area, Manufacturing Zone</li>
+                    <li class="py-2"><i class="bi bi-telephone me-2"></i>+1 (555) 123-4567</li>
+                    <li class="py-2"><i class="bi bi-envelope me-2"></i>info@petbot.com</li>
+                </ul>
+            </div>
+            <hr class="border-secondary mt-5">
+            <div class="text-center text-secondary pt-3">
+                <p>© 2026 PETBot Manufacturing. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
